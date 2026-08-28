@@ -1,0 +1,10 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+scratch/
+.system_generated/
+build_*.py
+merge_*.py
